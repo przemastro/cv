@@ -237,7 +237,7 @@ It is a fully operational proof of concept of astronomical fandom. I learned pyt
   <summary>2011</summary>
 
 ###
-> For my Master Thesis "Frequency analysis and mode identification of Beta Cephei Type star SY Equ" I created code in Matlab (the worst possible choice :)) which searched stellar pulsations in spectroscopic data:
+> For my Master Thesis "Frequency analysis and mode identification of Beta Cephei Type star SY Equ" I created code in Matlab which searched stellar pulsations in spectroscopic data (The code sadly is lost):
 - Technology Stack: Matlab, LaTex
 - My Thesis: [https://github.com/przemastro/master-thesis-polish ](https://github.com/przemastro/master-thesis-polish/blob/master/master-thesis.pdf)
   
