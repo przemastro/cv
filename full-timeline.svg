@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="5628" viewBox="0 0 920 5628" font-family="DejaVu Sans, sans-serif">
+<title>Full timeline · 2027 plans to 1984</title>
+<rect width="920" height="5628" rx="20" fill="#0b192e"/>
+<path d="M142 61 V213" stroke="#ffce87" stroke-dasharray="5 6" stroke-width="2"/>
+<path d="M142 213 V5537" stroke="#507990" stroke-width="2"/>
+<g id="year-2027"><title>2027 · Plans</title>
+<circle cx="142" cy="61" r="12" fill="#ffce87" opacity=".16"/>
+<circle cx="142" cy="61" r="6" fill="#ffce87"/>
+<text x="120" y="67" text-anchor="end" fill="#ffce87" font-weight="bold" font-size="17">2027</text>
+<rect x="169" y="24" width="728" height="134" rx="14" fill="#112c40"/>
+<text x="194" y="68" fill="#ffce87" font-weight="700" font-size="23">Plans</text>
+<text x="194" y="103" fill="#d2dfec" font-weight="400" font-size="17">I plan to expand my own AI assistants and develop reusable skills for each one.</text>
+<text x="194" y="127" fill="#d2dfec" font-weight="400" font-size="17">My other goal is to finish building my little house in the mountains.</text>
+</g>
+<g id="year-2026"><title>2026 · ASQO, AI Radar and Trails</title>
+<circle cx="142" cy="213" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="213" r="6" fill="#79e5d3"/>
+<text x="120" y="219" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2026</text>
+<rect x="169" y="176" width="728" height="592" rx="14" fill="#112c40"/>
+<text x="194" y="220" fill="#79e5d3" font-weight="700" font-size="23">ASQO, AI Radar and Trails</text>
+<text x="194" y="255" fill="#ffffff" font-weight="700" font-size="17">ASQO · Personal project</text>
+<text x="194" y="285" fill="#d2dfec" font-weight="400" font-size="17">I built an Electron desktop prototype that lets testers map application screens,</text>
+<text x="194" y="309" fill="#d2dfec" font-weight="400" font-size="17">review the results and assemble test workflows from reusable skills. I</text>
+<text x="194" y="333" fill="#d2dfec" font-weight="400" font-size="17">separated workflow design from execution so testers can review each step</text>
+<text x="194" y="357" fill="#d2dfec" font-weight="400" font-size="17">before running it.</text>
+<text x="194" y="391" fill="#d2dfec" font-weight="400" font-size="17">I added a manager with separate task histories and permission checks for each</text>
+<text x="194" y="415" fill="#d2dfec" font-weight="400" font-size="17">assistant. Automated tests verify that one assistant cannot run another</text>
+<text x="194" y="439" fill="#d2dfec" font-weight="400" font-size="17">assistant’s restricted tasks.</text>
+<text x="194" y="473" fill="#d2dfec" font-weight="400" font-size="17">ASQO Skills · ASQO Action Skills</text>
+<text x="194" y="507" fill="#ffffff" font-weight="700" font-size="17">AI Radar · Personal project</text>
+<text x="194" y="537" fill="#d2dfec" font-weight="400" font-size="17">I adapted the same app to draft research reports locally. It groups pasted</text>
+<text x="194" y="561" fill="#d2dfec" font-weight="400" font-size="17">excerpts by source type, checks dates, flags duplicate links and exports a</text>
+<text x="194" y="585" fill="#d2dfec" font-weight="400" font-size="17">draft. The run history records outcomes without retaining the excerpts.</text>
+<text x="194" y="619" fill="#ffffff" font-weight="700" font-size="17">Private skill repositories (access required)</text>
+<text x="194" y="649" fill="#d2dfec" font-weight="400" font-size="17">AI Radar · Security · Career · Builder · Privacy · Home · Health</text>
+<text x="194" y="683" fill="#ffffff" font-weight="700" font-size="17">Trails · Personal project</text>
+<text x="194" y="713" fill="#d2dfec" font-weight="400" font-size="17">I prototyped a progressive web app for logging hikes and earning badges for</text>
+<text x="194" y="737" fill="#d2dfec" font-weight="400" font-size="17">climbing peaks in Poland.</text>
+</g>
+<g id="year-2025"><title>2025 · Banking</title>
+<circle cx="142" cy="823" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="823" r="6" fill="#79e5d3"/>
+<text x="120" y="829" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2025</text>
+<rect x="169" y="786" width="728" height="110" rx="14" fill="#112c40"/>
+<text x="194" y="830" fill="#79e5d3" font-weight="700" font-size="23">Banking</text>
+<text x="194" y="865" fill="#d2dfec" font-weight="400" font-size="17">In September 2025, I started working for a bank (Confidential).</text>
+</g>
+<g id="year-2024"><title>2024 · Tezeusz.pl and mobile testing</title>
+<circle cx="142" cy="951" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="951" r="6" fill="#79e5d3"/>
+<text x="120" y="957" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2024</text>
+<rect x="169" y="914" width="728" height="202" rx="14" fill="#112c40"/>
+<text x="194" y="958" fill="#79e5d3" font-weight="700" font-size="23">Tezeusz.pl and mobile testing</text>
+<text x="194" y="993" fill="#d2dfec" font-weight="400" font-size="17">I started working for Tezeusz.pl.</text>
+<text x="194" y="1027" fill="#d2dfec" font-weight="400" font-size="17">I wrote two articles about mobile testing with Appium, covering image</text>
+<text x="194" y="1051" fill="#d2dfec" font-weight="400" font-size="17">comparison and device setup.</text>
+<text x="194" y="1085" fill="#d2dfec" font-weight="400" font-size="17">On a personal note, I finally started building my own little house on the prairie.</text>
+</g>
+<g id="year-2023"><title>2023 · Mobile automation and experiments with ChatGPT</title>
+<circle cx="142" cy="1171" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="1171" r="6" fill="#79e5d3"/>
+<text x="120" y="1177" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2023</text>
+<rect x="169" y="1134" width="728" height="432" rx="14" fill="#112c40"/>
+<text x="194" y="1178" fill="#79e5d3" font-weight="700" font-size="23">Mobile automation and experiments with ChatGPT</text>
+<text x="194" y="1213" fill="#ffffff" font-weight="700" font-size="17">Audio industry (Confidential) · Miquido</text>
+<text x="194" y="1243" fill="#d2dfec" font-weight="400" font-size="17">I started my first project written entirely in JavaScript. I worked with Appium,</text>
+<text x="194" y="1267" fill="#d2dfec" font-weight="400" font-size="17">Allure, GitLab CI, Cypress, Mocha, Sauce Labs and npm.</text>
+<text x="194" y="1301" fill="#d2dfec" font-weight="400" font-size="17">Cypress template · Appium template</text>
+<text x="194" y="1335" fill="#ffffff" font-weight="700" font-size="17">ChatGPT in software testing</text>
+<text x="194" y="1365" fill="#d2dfec" font-weight="400" font-size="17">I designed and ran experiments (private repository) to assess how useful</text>
+<text x="194" y="1389" fill="#d2dfec" font-weight="400" font-size="17">ChatGPT could be for software testing.</text>
+<text x="194" y="1423" fill="#ffffff" font-weight="700" font-size="17">Oil and gas industry (Confidential) · Miquido</text>
+<text x="194" y="1453" fill="#d2dfec" font-weight="400" font-size="17">I completed a project for a Polish client. I built automated tests that included</text>
+<text x="194" y="1477" fill="#d2dfec" font-weight="400" font-size="17">QR code scanning and integrated the test suite with Sauce Labs.</text>
+<text x="194" y="1511" fill="#d2dfec" font-weight="400" font-size="17">Tools included Kotlin, REST Assured, JWT, Appium, Allure, GitLab CI, Cucumber</text>
+<text x="194" y="1535" fill="#d2dfec" font-weight="400" font-size="17">and Jira. Framework template (private)</text>
+</g>
+<g id="year-2022"><title>2022 · Banking and Cucumber examples</title>
+<circle cx="142" cy="1621" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="1621" r="6" fill="#79e5d3"/>
+<text x="120" y="1627" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2022</text>
+<rect x="169" y="1584" width="728" height="256" rx="14" fill="#112c40"/>
+<text x="194" y="1628" fill="#79e5d3" font-weight="700" font-size="23">Banking and Cucumber examples</text>
+<text x="194" y="1663" fill="#ffffff" font-weight="700" font-size="17">Banking (Confidential) · Miquido</text>
+<text x="194" y="1693" fill="#d2dfec" font-weight="400" font-size="17">I created reusable templates for mobile, API and performance tests using</text>
+<text x="194" y="1717" fill="#d2dfec" font-weight="400" font-size="17">Kotlin, REST Assured, Locust, Appium, Allure, GitLab CI, Cucumber and Jira.</text>
+<text x="194" y="1751" fill="#d2dfec" font-weight="400" font-size="17">Locust template · WireMock template</text>
+<text x="194" y="1785" fill="#d2dfec" font-weight="400" font-size="17">I shared Java examples of Cucumber features, including scenario outlines, data</text>
+<text x="194" y="1809" fill="#d2dfec" font-weight="400" font-size="17">tables and hooks.</text>
+</g>
+<g id="year-2021"><title>2021 · Cloud testing and Tableau</title>
+<circle cx="142" cy="1895" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="1895" r="6" fill="#79e5d3"/>
+<text x="120" y="1901" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2021</text>
+<rect x="169" y="1858" width="728" height="280" rx="14" fill="#112c40"/>
+<text x="194" y="1902" fill="#79e5d3" font-weight="700" font-size="23">Cloud testing and Tableau</text>
+<text x="194" y="1937" fill="#ffffff" font-weight="700" font-size="17">London Stock Exchange</text>
+<text x="194" y="1967" fill="#d2dfec" font-weight="400" font-size="17">I built my first fully cloud-based test framework for a project running on AWS. I</text>
+<text x="194" y="1991" fill="#d2dfec" font-weight="400" font-size="17">worked with Kotlin, Tableau, Amazon S3, Snowflake, Jira, Serenity Reports and</text>
+<text x="194" y="2015" fill="#d2dfec" font-weight="400" font-size="17">Cucumber.</text>
+<text x="194" y="2049" fill="#d2dfec" font-weight="400" font-size="17">Framework template</text>
+<text x="194" y="2083" fill="#d2dfec" font-weight="400" font-size="17">I wrote about automating Tableau report tests through the API. I also shared</text>
+<text x="194" y="2107" fill="#d2dfec" font-weight="400" font-size="17">Google Sheets templates for work and personal use.</text>
+</g>
+<g id="year-2020"><title>2020 · My first mobile project</title>
+<circle cx="142" cy="2193" r="12" fill="#79e5d3" opacity=".16"/>
+<circle cx="142" cy="2193" r="6" fill="#79e5d3"/>
+<text x="120" y="2199" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2020</text>
+<rect x="169" y="2156" width="728" height="246" rx="14" fill="#112c40"/>
+<text x="194" y="2200" fill="#79e5d3" font-weight="700" font-size="23">My first mobile project</text>
+<text x="194" y="2235" fill="#ffffff" font-weight="700" font-size="17">Sanoma · Espeo Software</text>
+<text x="194" y="2265" fill="#d2dfec" font-weight="400" font-size="17">For my first mobile project, I built a test center for Sanoma, a Finnish company.</text>
+<text x="194" y="2289" fill="#d2dfec" font-weight="400" font-size="17">Screenshots of the test center show its dashboards and device setup. I used</text>
+<text x="194" y="2313" fill="#d2dfec" font-weight="400" font-size="17">Kotlin, OpenSTF, REST Assured, MongoDB, Appium, Jira, Allure and Cucumber.</text>
+<text x="194" y="2347" fill="#d2dfec" font-weight="400" font-size="17">I built a dashboard in Python and HTML to track my achievements in 2020 and</text>
+<text x="194" y="2371" fill="#d2dfec" font-weight="400" font-size="17">shared a collection of documentation templates.</text>
+</g>
+<g id="year-2019"><title>2019 · Santander and performance testing</title>
+<circle cx="142" cy="2457" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="2457" r="6" fill="#87c9ff"/>
+<text x="120" y="2463" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2019</text>
+<rect x="169" y="2420" width="728" height="168" rx="14" fill="#112c40"/>
+<text x="194" y="2464" fill="#87c9ff" font-weight="700" font-size="23">Santander and performance testing</text>
+<text x="194" y="2499" fill="#d2dfec" font-weight="400" font-size="17">I created a test automation framework template for several Santander</text>
+<text x="194" y="2523" fill="#d2dfec" font-weight="400" font-size="17">applications using Java, Maven, REST Assured, Jenkins and Jira.</text>
+<text x="194" y="2557" fill="#d2dfec" font-weight="400" font-size="17">I designed and ran a performance testing workshop.</text>
+</g>
+<g id="year-2018"><title>2018 · Aircraft engine data and tester training</title>
+<circle cx="142" cy="2643" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="2643" r="6" fill="#87c9ff"/>
+<text x="120" y="2649" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2018</text>
+<rect x="169" y="2606" width="728" height="256" rx="14" fill="#112c40"/>
+<text x="194" y="2650" fill="#87c9ff" font-weight="700" font-size="23">Aircraft engine data and tester training</text>
+<text x="194" y="2685" fill="#ffffff" font-weight="700" font-size="17">Rolls-Royce</text>
+<text x="194" y="2715" fill="#d2dfec" font-weight="400" font-size="17">On my second Rolls-Royce project, we used Azure Data Warehouse to estimate</text>
+<text x="194" y="2739" fill="#d2dfec" font-weight="400" font-size="17">the service life of aircraft engine components. It was the closest my work in IT</text>
+<text x="194" y="2763" fill="#d2dfec" font-weight="400" font-size="17">had come to scientific research. I worked with Python and Qt 4.</text>
+<text x="194" y="2797" fill="#d2dfec" font-weight="400" font-size="17">Data generator template</text>
+<text x="194" y="2831" fill="#d2dfec" font-weight="400" font-size="17">I developed a technical testing course and a testing glossary.</text>
+</g>
+<g id="year-2017"><title>2017 · Aircraft diagnostics and Android</title>
+<circle cx="142" cy="2917" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="2917" r="6" fill="#87c9ff"/>
+<text x="120" y="2923" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2017</text>
+<rect x="169" y="2880" width="728" height="294" rx="14" fill="#112c40"/>
+<text x="194" y="2924" fill="#87c9ff" font-weight="700" font-size="23">Aircraft diagnostics and Android</text>
+<text x="194" y="2959" fill="#ffffff" font-weight="700" font-size="17">Rolls-Royce · Impaq</text>
+<text x="194" y="2989" fill="#d2dfec" font-weight="400" font-size="17">I worked as a QA engineer, product owner and team lead on a .NET application</text>
+<text x="194" y="3013" fill="#d2dfec" font-weight="400" font-size="17">for aircraft engine diagnostics. I coordinated developers and testers and spent</text>
+<text x="194" y="3037" fill="#d2dfec" font-weight="400" font-size="17">several weeks covering for a BI developer, working with Tableau. The project</text>
+<text x="194" y="3061" fill="#d2dfec" font-weight="400" font-size="17">used C#, NUnit, SQL Server, NuGet and Azure.</text>
+<text x="194" y="3095" fill="#d2dfec" font-weight="400" font-size="17">I enjoyed leading the team and found that I especially valued hands-on</text>
+<text x="194" y="3119" fill="#d2dfec" font-weight="400" font-size="17">creative work. In my spare time, I learned Android development and built my</text>
+<text x="194" y="3143" fill="#d2dfec" font-weight="400" font-size="17">first Android app using Java and Maven.</text>
+</g>
+<g id="year-2016"><title>2016 · Arqonia, Barclays and GoForTesting</title>
+<circle cx="142" cy="3229" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="3229" r="6" fill="#87c9ff"/>
+<text x="120" y="3235" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2016</text>
+<rect x="169" y="3192" width="728" height="388" rx="14" fill="#112c40"/>
+<text x="194" y="3236" fill="#87c9ff" font-weight="700" font-size="23">Arqonia, Barclays and GoForTesting</text>
+<text x="194" y="3271" fill="#ffffff" font-weight="700" font-size="17">Arqonia 1.0 · Personal project</text>
+<text x="194" y="3301" fill="#d2dfec" font-weight="400" font-size="17">I learned Python and AngularJS by building a working prototype of an online</text>
+<text x="194" y="3325" fill="#d2dfec" font-weight="400" font-size="17">community for astronomy enthusiasts. I used Flask, Bootstrap and HTML to put</text>
+<text x="194" y="3349" fill="#d2dfec" font-weight="400" font-size="17">the web application together.</text>
+<text x="194" y="3383" fill="#ffffff" font-weight="700" font-size="17">Barclays · GFT</text>
+<text x="194" y="3413" fill="#d2dfec" font-weight="400" font-size="17">Eagle and Creds were my last two Barclays projects at GFT. On Creds, I used a</text>
+<text x="194" y="3437" fill="#d2dfec" font-weight="400" font-size="17">C# test framework with SpecFlow, configured TeamCity jobs and worked with</text>
+<text x="194" y="3461" fill="#d2dfec" font-weight="400" font-size="17">Perforce and Jira.</text>
+<text x="194" y="3495" fill="#ffffff" font-weight="700" font-size="17">GoForTesting · GFT</text>
+<text x="194" y="3525" fill="#d2dfec" font-weight="400" font-size="17">I led a team of testers on an internal recruitment application. We used Python,</text>
+<text x="194" y="3549" fill="#d2dfec" font-weight="400" font-size="17">Flask, Trello and Git.</text>
+</g>
+<g id="year-2015"><title>2015 · Data warehouse testing</title>
+<circle cx="142" cy="3635" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="3635" r="6" fill="#87c9ff"/>
+<text x="120" y="3641" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2015</text>
+<rect x="169" y="3598" width="728" height="202" rx="14" fill="#112c40"/>
+<text x="194" y="3642" fill="#87c9ff" font-weight="700" font-size="23">Data warehouse testing</text>
+<text x="194" y="3677" fill="#d2dfec" font-weight="400" font-size="17">I worked on Juno Exp for Barclaycard, a Barclays project focused on a SQL</text>
+<text x="194" y="3701" fill="#d2dfec" font-weight="400" font-size="17">Server data warehouse. I used Jira and Git.</text>
+<text x="194" y="3735" fill="#d2dfec" font-weight="400" font-size="17">T-SQL framework template</text>
+<text x="194" y="3769" fill="#d2dfec" font-weight="400" font-size="17">I also created my GitHub account.</text>
+</g>
+<g id="year-2014"><title>2014 · Leading a test team</title>
+<circle cx="142" cy="3855" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="3855" r="6" fill="#87c9ff"/>
+<text x="120" y="3861" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2014</text>
+<rect x="169" y="3818" width="728" height="392" rx="14" fill="#112c40"/>
+<text x="194" y="3862" fill="#87c9ff" font-weight="700" font-size="23">Leading a test team</text>
+<text x="194" y="3897" fill="#ffffff" font-weight="700" font-size="17">Barclays Investment Bank</text>
+<text x="194" y="3927" fill="#d2dfec" font-weight="400" font-size="17">On a compliance project, I led a team of testers for the first time. Our test</text>
+<text x="194" y="3951" fill="#d2dfec" font-weight="400" font-size="17">framework used Java, Maven, Selenium, TestNG, DynamicReports and REST</text>
+<text x="194" y="3975" fill="#d2dfec" font-weight="400" font-size="17">Assured. We worked with Perforce and Jira.</text>
+<text x="194" y="4009" fill="#ffffff" font-weight="700" font-size="17">Rule Financial / GFT</text>
+<text x="194" y="4039" fill="#d2dfec" font-weight="400" font-size="17">Rule CV was my first project at Rule Financial. I tested the user interface and</text>
+<text x="194" y="4063" fill="#d2dfec" font-weight="400" font-size="17">back-end services using Selenium and SoapUI, ran security checks with OWASP</text>
+<text x="194" y="4087" fill="#d2dfec" font-weight="400" font-size="17">ZAP and configured Jenkins. I also used Java, Maven, TestNG, Jira, TestLink and</text>
+<text x="194" y="4111" fill="#d2dfec" font-weight="400" font-size="17">Git.</text>
+<text x="194" y="4145" fill="#d2dfec" font-weight="400" font-size="17">Selenium and TestLink template</text>
+<text x="194" y="4179" fill="#d2dfec" font-weight="400" font-size="17">I turned 30.</text>
+</g>
+<g id="year-2013"><title>2013 · Data migration</title>
+<circle cx="142" cy="4265" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="4265" r="6" fill="#87c9ff"/>
+<text x="120" y="4271" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2013</text>
+<rect x="169" y="4228" width="728" height="168" rx="14" fill="#112c40"/>
+<text x="194" y="4272" fill="#87c9ff" font-weight="700" font-size="23">Data migration</text>
+<text x="194" y="4307" fill="#d2dfec" font-weight="400" font-size="17">On MIA, my first Scrum project, I learned PL/SQL while testing a data</text>
+<text x="194" y="4331" fill="#d2dfec" font-weight="400" font-size="17">migration. I also used HTML and Jira.</text>
+<text x="194" y="4365" fill="#d2dfec" font-weight="400" font-size="17">PL/SQL template</text>
+</g>
+<g id="year-2012"><title>2012 · Enterprise software and test automation</title>
+<circle cx="142" cy="4451" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="4451" r="6" fill="#87c9ff"/>
+<text x="120" y="4457" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2012</text>
+<rect x="169" y="4414" width="728" height="226" rx="14" fill="#112c40"/>
+<text x="194" y="4458" fill="#87c9ff" font-weight="700" font-size="23">Enterprise software and test automation</text>
+<text x="194" y="4493" fill="#d2dfec" font-weight="400" font-size="17">I joined Roche as a contractor through Sii Poland. GLIDE and TMS were my first</text>
+<text x="194" y="4517" fill="#d2dfec" font-weight="400" font-size="17">large-scale projects. I worked with HP Quality Center, Jira and Oracle SQL.</text>
+<text x="194" y="4551" fill="#d2dfec" font-weight="400" font-size="17">At XTM International, I built my first test automation framework using Java and</text>
+<text x="194" y="4575" fill="#d2dfec" font-weight="400" font-size="17">Selenium 1.0.</text>
+<text x="194" y="4609" fill="#d2dfec" font-weight="400" font-size="17">I also studied computer science at Poznań University of Technology.</text>
+</g>
+<g id="year-2011"><title>2011 · Getting started in software testing</title>
+<circle cx="142" cy="4695" r="12" fill="#87c9ff" opacity=".16"/>
+<circle cx="142" cy="4695" r="6" fill="#87c9ff"/>
+<text x="120" y="4701" text-anchor="end" fill="#87c9ff" font-weight="bold" font-size="17">2011</text>
+<rect x="169" y="4658" width="728" height="216" rx="14" fill="#112c40"/>
+<text x="194" y="4702" fill="#87c9ff" font-weight="700" font-size="23">Getting started in software testing</text>
+<text x="194" y="4737" fill="#d2dfec" font-weight="400" font-size="17">During my internship at Wikia, I learned the fundamentals of software testing</text>
+<text x="194" y="4761" fill="#d2dfec" font-weight="400" font-size="17">and got my first experience with object-oriented programming in Java and</text>
+<text x="194" y="4785" fill="#d2dfec" font-weight="400" font-size="17">Selenium 1.0.</text>
+<text x="194" y="4819" fill="#d2dfec" font-weight="400" font-size="17">As a freelance tester on uTest, I focused on manual exploratory testing for</text>
+<text x="194" y="4843" fill="#d2dfec" font-weight="400" font-size="17">companies including Autodesk, Facebook and C&amp;A.</text>
+</g>
+<g id="year-2003"><title>2003–2010 · Astronomy and programming</title>
+<circle cx="142" cy="4929" r="12" fill="#c6b5ff" opacity=".16"/>
+<circle cx="142" cy="4929" r="6" fill="#c6b5ff"/>
+<text x="120" y="4935" text-anchor="end" fill="#c6b5ff" font-weight="bold" font-size="17">2003–2010</text>
+<rect x="169" y="4892" width="728" height="356" rx="14" fill="#112c40"/>
+<text x="194" y="4936" fill="#c6b5ff" font-weight="700" font-size="23">Astronomy and programming</text>
+<text x="194" y="4971" fill="#d2dfec" font-weight="400" font-size="17">For my master’s thesis on the Beta Cephei star SY Equ, I wrote MATLAB code to</text>
+<text x="194" y="4995" fill="#d2dfec" font-weight="400" font-size="17">identify stellar pulsations in spectroscopic data. I typeset the thesis in LaTeX.</text>
+<text x="194" y="5019" fill="#d2dfec" font-weight="400" font-size="17">The original source code has since been lost.</text>
+<text x="194" y="5053" fill="#d2dfec" font-weight="400" font-size="17">I studied astronomy and astrophysics at KU Leuven and completed a summer</text>
+<text x="194" y="5077" fill="#d2dfec" font-weight="400" font-size="17">internship in astrophysics and heliophysics at Białków Observatory.</text>
+<text x="194" y="5111" fill="#d2dfec" font-weight="400" font-size="17">I began my astronomy studies at the University of Poznań, where I learned C</text>
+<text x="194" y="5135" fill="#d2dfec" font-weight="400" font-size="17">and Fortran, mostly on Linux. The C Programming Language by Brian</text>
+<text x="194" y="5159" fill="#d2dfec" font-weight="400" font-size="17">Kernighan and Dennis Ritchie shaped how I think about programming. I also</text>
+<text x="194" y="5183" fill="#d2dfec" font-weight="400" font-size="17">spent a year studying history and learned some Latin.</text>
+<text x="194" y="5217" fill="#d2dfec" font-weight="400" font-size="17">I turned 20 in 2004.</text>
+</g>
+<g id="year-1985"><title>1985–2002 · My first computers</title>
+<circle cx="142" cy="5303" r="12" fill="#c6b5ff" opacity=".16"/>
+<circle cx="142" cy="5303" r="6" fill="#c6b5ff"/>
+<text x="120" y="5309" text-anchor="end" fill="#c6b5ff" font-weight="bold" font-size="17">1985–2002</text>
+<rect x="169" y="5266" width="728" height="216" rx="14" fill="#112c40"/>
+<text x="194" y="5310" fill="#c6b5ff" font-weight="700" font-size="23">My first computers</text>
+<text x="194" y="5345" fill="#d2dfec" font-weight="400" font-size="17">My first encounters with computers were on a Commodore 64 and a Macintosh</text>
+<text x="194" y="5369" fill="#d2dfec" font-weight="400" font-size="17">Plus. I turned 10 in 1994. My first PC had a 350 MHz Pentium II processor and</text>
+<text x="194" y="5393" fill="#d2dfec" font-weight="400" font-size="17">ran Windows 98. I learned to program in Turbo Pascal.</text>
+<text x="194" y="5427" fill="#d2dfec" font-weight="400" font-size="17">This was also the era of C++, Windows 95, the first release of Java and the</text>
+<text x="194" y="5451" fill="#d2dfec" font-weight="400" font-size="17">dot-com boom and bust.</text>
+</g>
+<g id="year-1984"><title>1984 · The beginning</title>
+<circle cx="142" cy="5537" r="12" fill="#c6b5ff" opacity=".16"/>
+<circle cx="142" cy="5537" r="6" fill="#c6b5ff"/>
+<text x="120" y="5543" text-anchor="end" fill="#c6b5ff" font-weight="bold" font-size="17">1984</text>
+<rect x="169" y="5500" width="728" height="110" rx="14" fill="#112c40"/>
+<text x="194" y="5544" fill="#c6b5ff" font-weight="700" font-size="23">The beginning</text>
+<text x="194" y="5579" fill="#d2dfec" font-weight="400" font-size="17">I was born on October 13, 1984.</text>
+</g>
+</svg>
