@@ -31,5 +31,5 @@
 <text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">First QA roles</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Exploratory testing, Java and Selenium</text></g>
 <g transform="translate(0 442)" fill="#79e5d3">
 <text x="34" y="6" font-size="20" font-weight="bold">2003–10</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
-<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Astronomy</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Analyzed stellar spectra with MATLAB</text></g>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Programming in C and Fortran</text><text x="216" y="20" font-size="16" fill="#c6d9e7">I used MATLAB to analyze stellar spectra for my master’s thesis in astronomy.</text></g>
 </svg>
