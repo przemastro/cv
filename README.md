@@ -1,4 +1,4 @@
-# My GitHub CV - status June 2024
+# My GitHub CV — December 2026
 
 ## Important!
 - All repositories listed here were made from scratch after project was ended or my participation in the project was ended and are only demonstration vesrions of frameworks, tools and programms I did for the projects. This is not a client's code! 
@@ -8,11 +8,26 @@
 
 ![Dashboard](https://github.com/przemastro/cv/blob/master/career_032025.png)
 
-<details>
+<details open>
   <summary>2026</summary>
-  
-###  
-> In progress...
+
+### Personal projects
+
+**ASQO — QA automation**
+
+I built a desktop prototype that lets testers map application screens, review the results and assemble test workflows from reusable skills. I separated the skills from the actions they trigger so that testers can review a workflow before running it.
+
+- Built an assistant manager in Electron with separate task histories and permission checks for each profile.
+- Added automated tests to check that one assistant cannot run another assistant’s restricted tasks.
+- [ASQO Skills](https://github.com/przemastro/asqo-skills) and [ASQO Action Skills](https://github.com/przemastro/asqo-action-skills).
+
+**AI Radar — local report drafting**
+
+I used AI Radar to test whether the same desktop app could support a task outside QA. The prototype groups pasted research excerpts by source type, checks dates and duplicate links, and exports a draft report. Its run history records outcomes without storing the excerpts.
+
+**Trails — hiking log**
+
+I prototyped a progressive web app for tracking hiking routes and collecting badges for mountain summits in Poland.
 
 </details>
 
