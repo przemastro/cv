@@ -57,12 +57,14 @@
 <rect x="802" y="464" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="464" width="48.07692307692308" height="9" fill="#78bdf8" rx="4"/><text x="970" y="474" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">5</text>
 <text x="504" y="506" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">API testing</text>
 <rect x="802" y="496" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="496" width="33.65384615384615" height="9" fill="#78bdf8" rx="4"/><text x="970" y="506" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">3.5</text>
-<text x="504" y="538" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">Locust / JMeter</text>
-<rect x="802" y="528" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="528" width="14.423076923076923" height="9" fill="#78bdf8" rx="4"/><text x="970" y="538" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1.5</text>
-<text x="504" y="570" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">AWS S3 / Snowflake</text>
-<rect x="802" y="560" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="560" width="9.615384615384615" height="9" fill="#78bdf8" rx="4"/><text x="970" y="570" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1</text>
-<text x="504" y="602" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">Tableau</text>
+<text x="504" y="538" fill="#ffce87" font-size="14" font-weight="400" text-anchor="start">AI tools (Claude Code, GitHub Copilot)</text>
+<rect x="802" y="528" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="528" width="19.23077" height="9" fill="#ffce87" rx="4"/><text x="970" y="538" fill="#ffce87" font-size="16" font-weight="700" text-anchor="end">2</text>
+<text x="504" y="570" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">Locust / JMeter</text>
+<rect x="802" y="560" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="560" width="14.423076923076923" height="9" fill="#78bdf8" rx="4"/><text x="970" y="570" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1.5</text>
+<text x="504" y="602" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">AWS S3 / Snowflake</text>
 <rect x="802" y="592" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="592" width="9.615384615384615" height="9" fill="#78bdf8" rx="4"/><text x="970" y="602" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="504" y="634" fill="#e1ecf5" font-size="15" font-weight="400" text-anchor="start">Tableau</text>
+<rect x="802" y="624" width="125" height="9" fill="#243c53" rx="4"/><rect x="802" y="624" width="9.615384615384615" height="9" fill="#78bdf8" rx="4"/><text x="970" y="634" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1</text>
 <rect x="24" y="667" width="952" height="144" fill="#122b42" rx="12"/><text x="45" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">4</text>
 <text x="92" y="709" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">QA lead · years</text>
 <text x="281" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">1</text>
