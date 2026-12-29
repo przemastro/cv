@@ -12,6 +12,8 @@ parts = []
 nodes = []
 for year, title, body in zip(*[iter(rows)] * 3):
     year_id = int(year[:4])
+    if year_id == 2024:
+        body = re.sub(r"^I started working for [^\n]+$", "I started working for an online bookseller.", body, flags=re.M)
     accent = ("#ffce87" if year_id == 2027 else "#79e5d3" if year_id >= 2020
               else "#87c9ff" if year_id >= 2011 else "#c6b5ff")
     top = y
