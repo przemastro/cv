@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" font-family="DejaVu Sans, sans-serif">
+<title>From stellar spectra to software testing</title>
+<defs><linearGradient id="sky" x2="1" y2="0.5"><stop stop-color="#0b162b"/><stop offset="1" stop-color="#10384a"/></linearGradient></defs>
+<rect width="920" height="510" rx="20" fill="url(#sky)"/>
+<path fill="#1c5261" d="M512 510L694 345 725 359 816 242 850 284 892 218 920 250V490Q920 510 900 510Z"/>
+<path fill="#153d51" d="M595 510L746 391 790 403 882 300 920 332V490Q920 510 900 510Z"/>
+<path fill="#092137" d="M500 510L660 450 725 472 830 392 862 409 920 368V490Q920 510 900 510Z"/>
+<path stroke="#649ba8" fill="none" d="M669 153L740 132 765 78 833 101 866 53M740 132L801 185"/>
+<circle cx="669" cy="153" r="3" fill="#fff"/><circle cx="740" cy="132" r="3" fill="#fff"/><circle cx="765" cy="78" r="3" fill="#fff"/><circle cx="833" cy="101" r="3" fill="#fff"/><circle cx="866" cy="53" r="3" fill="#fff"/><circle cx="801" cy="185" r="3" fill="#fff"/>
+<circle cx="635" cy="22" r="0.45" fill="#9dcada"/><circle cx="682" cy="95" r="0.9" fill="#9dcada"/><circle cx="729" cy="168" r="1.35" fill="#9dcada"/><circle cx="776" cy="27" r="0.45" fill="#9dcada"/><circle cx="823" cy="100" r="0.9" fill="#9dcada"/><circle cx="870" cy="173" r="1.35" fill="#9dcada"/><circle cx="654" cy="32" r="0.45" fill="#9dcada"/><circle cx="701" cy="105" r="0.9" fill="#9dcada"/><circle cx="748" cy="178" r="1.35" fill="#9dcada"/><circle cx="795" cy="37" r="0.45" fill="#9dcada"/><circle cx="842" cy="110" r="0.9" fill="#9dcada"/><circle cx="889" cy="183" r="1.35" fill="#9dcada"/><circle cx="673" cy="42" r="0.45" fill="#9dcada"/><circle cx="720" cy="115" r="0.9" fill="#9dcada"/><circle cx="767" cy="188" r="1.35" fill="#9dcada"/><circle cx="814" cy="47" r="0.45" fill="#9dcada"/><circle cx="861" cy="120" r="0.9" fill="#9dcada"/><circle cx="645" cy="193" r="1.35" fill="#9dcada"/><circle cx="692" cy="52" r="0.45" fill="#9dcada"/><circle cx="739" cy="125" r="0.9" fill="#9dcada"/><circle cx="786" cy="198" r="1.35" fill="#9dcada"/><circle cx="833" cy="57" r="0.45" fill="#9dcada"/><circle cx="880" cy="130" r="0.9" fill="#9dcada"/><circle cx="664" cy="203" r="1.35" fill="#9dcada"/><circle cx="711" cy="62" r="0.45" fill="#9dcada"/><circle cx="758" cy="135" r="0.9" fill="#9dcada"/><circle cx="805" cy="208" r="1.35" fill="#9dcada"/><circle cx="852" cy="67" r="0.45" fill="#9dcada"/><circle cx="636" cy="140" r="0.9" fill="#9dcada"/><circle cx="683" cy="213" r="1.35" fill="#9dcada"/><circle cx="730" cy="72" r="0.45" fill="#9dcada"/><circle cx="777" cy="145" r="0.9" fill="#9dcada"/><circle cx="824" cy="218" r="1.35" fill="#9dcada"/><circle cx="871" cy="77" r="0.45" fill="#9dcada"/><circle cx="655" cy="150" r="0.9" fill="#9dcada"/><circle cx="702" cy="223" r="1.35" fill="#9dcada"/><circle cx="749" cy="82" r="0.45" fill="#9dcada"/><circle cx="796" cy="155" r="0.9" fill="#9dcada"/><circle cx="843" cy="228" r="1.35" fill="#9dcada"/>
+<text x="34" y="41" fill="#b9d1e4" font-size="15" font-weight="bold" letter-spacing="3">CAREER MILESTONES</text>
+<path d="M189 88V147" stroke="#ffc875" stroke-dasharray="5 5" stroke-width="2"/>
+<path d="M189 147V442" stroke="#55989b" stroke-width="2"/>
+<g transform="translate(0 88)" fill="#ffce87">
+<text x="34" y="6" font-size="20" font-weight="bold">2027</text><circle cx="189" r="7" stroke="currentColor" style="color:#ffce87" fill="#0b162b" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" >Plans</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Build new AI skills and finish my mountain home</text></g>
+<g transform="translate(0 147)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2026</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">AI assistants</text><text x="216" y="20" font-size="16" fill="#c6d9e7">ASQO, AI Radar and reusable workflows</text></g>
+<g transform="translate(0 206)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2025</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Banking</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Started working for a bank in September</text></g>
+<g transform="translate(0 265)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2020–24</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Mobile and cloud testing</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Appium, AWS, Tableau and JavaScript</text></g>
+<g transform="translate(0 324)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2014–19</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Leading test teams</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Banking, aircraft diagnostics and data platforms</text></g>
+<g transform="translate(0 383)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2011–13</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">First QA roles</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Exploratory testing, Java and Selenium</text></g>
+<g transform="translate(0 442)" fill="#79e5d3">
+<text x="34" y="6" font-size="20" font-weight="bold">2003–10</text><circle cx="189" r="7" stroke="currentColor" style="color:#79e5d3" fill="#79e5d3" stroke-width="2"/>
+<text x="216" y="-2" font-size="21" font-weight="bold" fill="#f7fafc">Astronomy</text><text x="216" y="20" font-size="16" fill="#c6d9e7">Analyzed stellar spectra with MATLAB</text></g>
+</svg>

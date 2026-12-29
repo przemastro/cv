@@ -6,9 +6,11 @@ I started out looking for patterns in stellar spectra. Today I build tools that 
 
 The examples based on client projects are independent demos I built from scratch after my involvement ended. They contain no client code. If a link returns a 404, please ask me for access.
 
-![Career overview, March 2025](https://github.com/przemastro/cv/blob/master/career_032025.png)
+![Career milestones from astronomy to QA and AI assistants, with plans for 2027](./career-timeline.svg)
 
-## Timeline
+[Previous career overview · March 2025](./career_032025.png)
+
+## Full timeline
 
 ### 2027 · Plans
 
