@@ -54,4 +54,4 @@ output = [f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="{y}" vie
           f'<path d="M142 {nodes[0]} V{nodes[1]}" stroke="#ffce87" stroke-dasharray="5 6" stroke-width="2"/>',
           f'<path d="M142 {nodes[1]} V{nodes[-1]}" stroke="#507990" stroke-width="2"/>',
           *parts, '</svg>']
-Path("full-timeline.svg").write_text("\n".join(output)+"\n", encoding="utf-8")
+Path("career-history.svg").write_text("\n".join(output)+"\n", encoding="utf-8")

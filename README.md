@@ -22,7 +22,7 @@ My work has ranged from exploratory testing of individual apps to automating che
 
 [Read the text version](./TIMELINE.md) · [Browse project links](#project-links)
 
-![Career timeline from 2027 plans back to 1984. All entries are available in the text version above.](./full-timeline.svg)
+![Career timeline from 2027 plans back to 1984. All entries are available in the text version above.](./career-history.svg)
 
 ## Project links
 
