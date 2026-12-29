@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="836" viewBox="0 0 1000 836" font-family="DejaVu Sans, sans-serif"><title>QA career dashboard — December 2026</title>
+<rect width="1000" height="836" rx="20" fill="#0b192e"/><text x="28" y="40" fill="#79e5d3" font-size="20" font-weight="700" text-anchor="start">QA &amp; TEST AUTOMATION</text>
+<text x="970" y="40" fill="#c0d3e2" font-size="15" font-weight="700" text-anchor="end">DECEMBER 2026</text>
+<rect x="24" y="64" width="231" height="102" fill="#143149" rx="10"/><text x="37" y="115" fill="#79e5d3" font-size="42" font-weight="700" text-anchor="start">15</text>
+<text x="37" y="144" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Years of experience</text>
+<rect x="264" y="64" width="231" height="102" fill="#143149" rx="10"/><text x="277" y="115" fill="#79e5d3" font-size="42" font-weight="700" text-anchor="start">13</text>
+<text x="277" y="144" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Years in QA automation</text>
+<rect x="504" y="64" width="231" height="102" fill="#143149" rx="10"/><text x="517" y="115" fill="#78bdf8" font-size="42" font-weight="700" text-anchor="start">21</text>
+<text x="517" y="144" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Projects</text>
+<rect x="744" y="64" width="231" height="102" fill="#143149" rx="10"/><text x="757" y="115" fill="#78bdf8" font-size="42" font-weight="700" text-anchor="start">15</text>
+<text x="757" y="144" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Test automation frameworks</text>
+<text x="30" y="210" fill="#79e5d3" font-size="19" font-weight="700" text-anchor="start">Languages and frameworks</text>
+<text x="482" y="210" fill="#79e5d3" font-size="12" font-weight="700" text-anchor="end">YEARS</text>
+<text x="30" y="250" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Selenium / Appium</text>
+<rect x="286" y="240" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="240" width="114.75" height="8" fill="#79e5d3" rx="4"/><text x="482" y="250" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">9</text>
+<text x="30" y="282" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Java / Kotlin</text>
+<rect x="286" y="272" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="272" width="102" height="8" fill="#79e5d3" rx="4"/><text x="482" y="282" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">8</text>
+<text x="30" y="314" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">TestNG / JUnit / Mocha / NUnit</text>
+<rect x="286" y="304" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="304" width="95.625" height="8" fill="#79e5d3" rx="4"/><text x="482" y="314" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">7.5</text>
+<text x="30" y="346" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">SQL (PL/SQL, MySQL, T-SQL)</text>
+<rect x="286" y="336" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="336" width="89.25" height="8" fill="#79e5d3" rx="4"/><text x="482" y="346" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">7</text>
+<text x="30" y="378" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Gherkin (Cucumber, SpecFlow)</text>
+<rect x="286" y="368" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="368" width="89.25" height="8" fill="#79e5d3" rx="4"/><text x="482" y="378" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">7</text>
+<text x="30" y="410" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Allure / Serenity</text>
+<rect x="286" y="400" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="400" width="63.75" height="8" fill="#79e5d3" rx="4"/><text x="482" y="410" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">5</text>
+<text x="30" y="442" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Docker</text>
+<rect x="286" y="432" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="432" width="38.25" height="8" fill="#79e5d3" rx="4"/><text x="482" y="442" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">3</text>
+<text x="30" y="474" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">REST Assured / WireMock</text>
+<rect x="286" y="464" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="464" width="38.25" height="8" fill="#79e5d3" rx="4"/><text x="482" y="474" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">3</text>
+<text x="30" y="506" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Sauce Labs / BrowserStack / STF</text>
+<rect x="286" y="496" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="496" width="38.25" height="8" fill="#79e5d3" rx="4"/><text x="482" y="506" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">3</text>
+<text x="30" y="538" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Python</text>
+<rect x="286" y="528" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="528" width="25.5" height="8" fill="#79e5d3" rx="4"/><text x="482" y="538" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">2</text>
+<text x="30" y="570" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">JavaScript / TypeScript</text>
+<rect x="286" y="560" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="560" width="12.75" height="8" fill="#79e5d3" rx="4"/><text x="482" y="570" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="30" y="602" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Cypress / Playwright</text>
+<rect x="286" y="592" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="592" width="12.75" height="8" fill="#79e5d3" rx="4"/><text x="482" y="602" fill="#79e5d3" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="30" y="634" fill="#ffce87" font-size="14.4" font-weight="400" text-anchor="start">AI agents for QA</text>
+<rect x="286" y="624" width="153" height="8" fill="#243c53" rx="4"/><rect x="286" y="624" width="12.75" height="8" fill="#ffce87" rx="4"/><text x="482" y="634" fill="#ffce87" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="515" y="210" fill="#78bdf8" font-size="19" font-weight="700" text-anchor="start">Tools and testing</text>
+<text x="967" y="210" fill="#78bdf8" font-size="12" font-weight="700" text-anchor="end">YEARS</text>
+<text x="515" y="250" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Jira / VSTS</text>
+<rect x="771" y="240" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="240" width="153" height="8" fill="#78bdf8" rx="4"/><text x="967" y="250" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">12</text>
+<text x="515" y="282" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Git / Perforce</text>
+<rect x="771" y="272" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="272" width="114.75" height="8" fill="#78bdf8" rx="4"/><text x="967" y="282" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">9</text>
+<text x="515" y="314" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Postman / Charles Proxy</text>
+<rect x="771" y="304" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="304" width="102" height="8" fill="#78bdf8" rx="4"/><text x="967" y="314" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">8</text>
+<text x="515" y="346" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">TestLink / HP ALM / TestRail / Xray</text>
+<rect x="771" y="336" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="336" width="102" height="8" fill="#78bdf8" rx="4"/><text x="967" y="346" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">8</text>
+<text x="515" y="378" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Web testing</text>
+<rect x="771" y="368" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="368" width="95.625" height="8" fill="#78bdf8" rx="4"/><text x="967" y="378" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">7.5</text>
+<text x="515" y="410" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Database testing</text>
+<rect x="771" y="400" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="400" width="89.25" height="8" fill="#78bdf8" rx="4"/><text x="967" y="410" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">7</text>
+<text x="515" y="442" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Jenkins / GitLab CI / TeamCity</text>
+<rect x="771" y="432" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="432" width="76.5" height="8" fill="#78bdf8" rx="4"/><text x="967" y="442" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">6</text>
+<text x="515" y="474" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Mobile testing (Android, iOS)</text>
+<rect x="771" y="464" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="464" width="51" height="8" fill="#78bdf8" rx="4"/><text x="967" y="474" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">4</text>
+<text x="515" y="506" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">API testing</text>
+<rect x="771" y="496" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="496" width="44.625" height="8" fill="#78bdf8" rx="4"/><text x="967" y="506" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">3.5</text>
+<text x="515" y="538" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Locust / JMeter</text>
+<rect x="771" y="528" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="528" width="19.125" height="8" fill="#78bdf8" rx="4"/><text x="967" y="538" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1.5</text>
+<text x="515" y="570" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">AWS S3 / Snowflake</text>
+<rect x="771" y="560" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="560" width="12.75" height="8" fill="#78bdf8" rx="4"/><text x="967" y="570" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="515" y="602" fill="#e1ecf5" font-size="14.4" font-weight="400" text-anchor="start">Tableau</text>
+<rect x="771" y="592" width="153" height="8" fill="#243c53" rx="4"/><rect x="771" y="592" width="12.75" height="8" fill="#78bdf8" rx="4"/><text x="967" y="602" fill="#78bdf8" font-size="16" font-weight="700" text-anchor="end">1</text>
+<rect x="24" y="667" width="952" height="144" fill="#122b42" rx="12"/><text x="45" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">4</text>
+<text x="92" y="709" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">QA lead · years</text>
+<text x="281" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">1</text>
+<text x="328" y="709" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Product owner · years</text>
+<text x="517" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">0.5</text>
+<text x="564" y="709" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Developer · years</text>
+<text x="753" y="711" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">8</text>
+<text x="800" y="709" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Articles written</text>
+<text x="45" y="775" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">5</text>
+<text x="92" y="773" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Careers managed</text>
+<text x="281" y="775" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">3</text>
+<text x="328" y="773" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">People promoted</text>
+<text x="517" y="775" fill="#ffce87" font-size="23" font-weight="700" text-anchor="start">52</text>
+<text x="564" y="773" fill="#e1ecf5" font-size="14" font-weight="400" text-anchor="start">Candidates interviewed</text>
+</svg>

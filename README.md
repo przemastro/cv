@@ -6,6 +6,8 @@ I started out looking for patterns in stellar spectra. Today I build tools that 
 
 The examples based on client projects are independent demos I built from scratch after my involvement ended. They contain no client code. If a link returns a 404, please ask me for access.
 
+![15 years of experience, 13 in QA automation, 21 projects and 15 test automation frameworks](./career-dashboard.svg)
+
 ![Career milestones from astronomy to QA and AI assistants, with plans for 2027](./career-timeline.svg)
 
 [Previous career overview · March 2025](./career_032025.png)
