@@ -10,6 +10,12 @@ The examples based on client projects are independent demos I built from scratch
 
 ![15 years of experience, 13 in QA automation, 2 working with AI, 21 projects and 15 test automation frameworks](./career-dashboard.svg)
 
+## Industries and company size
+
+![12+ organizations across 8 industries including banking, aerospace, pharmaceuticals, energy, software, audio technology, retail and media. One client employed over 50,000 people worldwide.](./industry-experience.svg)
+
+My work has ranged from exploratory testing of individual apps to automating checks for banking data warehouses and testing aircraft engine diagnostics.
+
 [Previous career overview · March 2025](./career_032025.png)
 
 ## Full timeline

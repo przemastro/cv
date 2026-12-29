@@ -45,12 +45,12 @@
 <text x="194" y="830" fill="#79e5d3" font-weight="700" font-size="23">Banking</text>
 <text x="194" y="865" fill="#d2dfec" font-weight="400" font-size="17">In September 2025, I started working for a bank (Confidential).</text>
 </g>
-<g id="year-2024"><title>2024 · Tezeusz.pl and mobile testing</title>
+<g id="year-2024"><title>2024 · Mobile testing with Appium</title>
 <circle cx="142" cy="951" r="12" fill="#79e5d3" opacity=".16"/>
 <circle cx="142" cy="951" r="6" fill="#79e5d3"/>
 <text x="120" y="957" text-anchor="end" fill="#79e5d3" font-weight="bold" font-size="17">2024</text>
 <rect x="169" y="914" width="728" height="202" rx="14" fill="#112c40"/>
-<text x="194" y="958" fill="#79e5d3" font-weight="700" font-size="23">Tezeusz.pl and mobile testing</text>
+<text x="194" y="958" fill="#79e5d3" font-weight="700" font-size="23">Mobile testing with Appium</text>
 <text x="194" y="993" fill="#d2dfec" font-weight="400" font-size="17">I started working for Tezeusz.pl.</text>
 <text x="194" y="1027" fill="#d2dfec" font-weight="400" font-size="17">I wrote two articles about mobile testing with Appium, covering image</text>
 <text x="194" y="1051" fill="#d2dfec" font-weight="400" font-size="17">comparison and device setup.</text>

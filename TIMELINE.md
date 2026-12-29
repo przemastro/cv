@@ -45,7 +45,7 @@ In September 2025, I started working for a bank (Confidential).
 
 <a name="year-2024"></a>
 
-### 2024 · Tezeusz.pl and mobile testing
+### 2024 · Mobile testing with Appium
 
 I started working for Tezeusz.pl.
 
