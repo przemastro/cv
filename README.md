@@ -1,300 +1,194 @@
-# My GitHub CV — December 2026
+# My GitHub CV
 
-## Important!
-- All repositories listed here were made from scratch after project was ended or my participation in the project was ended and are only demonstration vesrions of frameworks, tools and programms I did for the projects. This is not a client's code! 
+**QA & test automation · Career timeline · Updated December 2026**
 
-- If you get 404 ask me for the access!
+I started out looking for patterns in stellar spectra. Today I build tools that help testers explore applications, automate checks and understand test results.
 
+The examples based on client projects are independent demos I built from scratch after my involvement ended. They contain no client code. If a link returns a 404, please ask me for access.
 
-![Dashboard](https://github.com/przemastro/cv/blob/master/career_032025.png)
+![Career overview, March 2025](https://github.com/przemastro/cv/blob/master/career_032025.png)
 
-<details open>
-  <summary>2026</summary>
+## Timeline
 
-### Personal projects
+### 2027 · Plans
 
-**ASQO — QA automation**
+I plan to expand my own AI assistants and develop reusable skills for each one. My other goal is to finish building my little house in the mountains.
 
-I built a desktop prototype that lets testers map application screens, review the results and assemble test workflows from reusable skills. I separated the skills from the actions they trigger so that testers can review a workflow before running it.
+### 2026 · ASQO, AI Radar and Trails
 
-- Built an assistant manager in Electron with separate task histories and permission checks for each profile.
-- Added automated tests to check that one assistant cannot run another assistant’s restricted tasks.
-- [ASQO Skills](https://github.com/przemastro/asqo-skills) and [ASQO Action Skills](https://github.com/przemastro/asqo-action-skills).
+**ASQO · Personal project**
 
-**AI Radar — local report drafting**
+I built an [Electron desktop prototype](https://github.com/przemastro/Sandbox/tree/feature/asqo-assistant-manager/desktop) that lets testers map application screens, review the results and assemble test workflows from reusable skills. I separated workflow design from execution so testers can review each step before running it.
 
-I used AI Radar to test whether the same desktop app could support a task outside QA. The prototype groups pasted research excerpts by source type, checks dates and duplicate links, and exports a draft report. Its run history records outcomes without storing the excerpts.
+I added a manager with separate task histories and permission checks for each assistant. Automated tests verify that one assistant cannot run another assistant’s restricted tasks.
 
-**Trails — hiking log**
+[ASQO Skills](https://github.com/przemastro/asqo-skills) · [ASQO Action Skills](https://github.com/przemastro/asqo-action-skills)
 
-I prototyped a progressive web app for tracking hiking routes and collecting badges for mountain summits in Poland.
+**AI Radar · Personal project**
 
-</details>
+I adapted the same app to draft research reports locally. It groups pasted excerpts by source type, checks dates, flags duplicate links and exports a draft. The run history records outcomes without retaining the excerpts.
 
-<details>
-  <summary>2025</summary>
+**Private skill repositories** (access required)
+[AI Radar](https://github.com/przemastro/asqo-ai-radar-skills) · [Security](https://github.com/przemastro/asqo-security-skills) · [Career](https://github.com/przemastro/asqo-career-skills) · [Builder](https://github.com/przemastro/asqo-builder-skills) · [Privacy](https://github.com/przemastro/asqo-privacy-skills) · [Home](https://github.com/przemastro/asqo-home-skills) · [Health](https://github.com/przemastro/asqo-health-skills)
 
-###  
-> I started working for Tezeusz.pl
+**Trails · Personal project**
 
-> Finally I started building My little house on the praire :)
+I prototyped a progressive web app for logging hikes and earning badges for climbing peaks in Poland.
 
-> I wrote an article on image comparison for appium mobile testing 
-- Article: https://github.com/przemastro/articles/blob/master/Articles/mobile-apps-visual-testing.md
+### 2025 · Banking
 
-> I wrote an article on devices setup for appium mobile testing
-- Article: https://github.com/przemastro/articles/blob/master/Articles/devices-setup-for-appium-mobile-testing.md
+In September 2025, I started working for a bank (Confidential).
 
-</details>
+### 2024 · Tezeusz.pl and mobile testing
 
-<details>
-  <summary>2024</summary>
+I started working for Tezeusz.pl.
 
-###
-> I started project for (Confidential) company in the audio industry via Miquido. My first pure JS project.
-- Technology Stack: Javascript, Appium, Allure, GitlabCI, Cypress, Mocha, Saucelabs, npm
-- Framework Template (Cypress): https://github.com/przemastro/javascript-cypress-framework-template
-- Framework Template (Appium): https://github.com/przemastro/javascript-appium-saucelabs-framework-template
+I wrote two articles about mobile testing with Appium, covering [image comparison](https://github.com/przemastro/articles/blob/master/Articles/mobile-apps-visual-testing.md) and [device setup](https://github.com/przemastro/articles/blob/master/Articles/devices-setup-for-appium-mobile-testing.md).
 
-> I designed and performed tests of chatGPT usefulness in IT testing.
-- Article: https://github.com/przemastro/AI_tests
+On a personal note, I finally started building my own little house on the prairie.
 
-> I started and completed project for (Confidential) via Miquido in polish Oil and Gas industry. I designed and created tests automation, which consisted of features such as integration with SauceLabs, QR codes scanning etc.
-- Technology Stack: Kotlin, RestAssured, JWT, Appium, Allure, GitlabCI, Cucumber, Saucelabs, Jira
-- Framework Template: https://github.com/przemastro/kotlin-restassured-jwt-framework-template
+### 2023 · Mobile automation and experiments with ChatGPT
 
-</details>
+**Audio industry (Confidential) · Miquido**
 
-<details>
-  <summary>2023</summary>
+I started my first project written entirely in JavaScript. I worked with Appium, Allure, GitLab CI, Cypress, Mocha, Sauce Labs and npm.
 
-###
-> I wrote an article on building data loader in python
-- Article: https://www.miquido.com/blog/build-test-data-loader/
+[Cypress template](https://github.com/przemastro/javascript-cypress-framework-template) · [Appium template](https://github.com/przemastro/javascript-appium-saucelabs-framework-template)
 
-> I wrote an article on spreadsheed dashboard:
-- Article: https://www.miquido.com/blog/test-results-dashboard-google-sheets/
+**ChatGPT in software testing**
 
-> I wrote an article on Cucumber features:
-- Article: https://www.miquido.com/blog/cucumber-features/
-- Framework Template: https://github.com/przemastro/java-cucumber-framework-template
+I [designed and ran experiments (private repository)](https://github.com/przemastro/AI_tests) to assess how useful ChatGPT could be for software testing.
 
-> I started project for (Confidential) via Miquido in Banking sector. I created set of templates for tests automation: Mobile, API, Performance
-- Technology Stack: Kotlin, RestAssured, Locust, Appium, Allure, GitlabCI, Cucumber, Jira
-- Framework Template: https://github.com/przemastro/kotlin-locust-framework-template
-- Framework Template: https://github.com/przemastro/kotlin-wiremock-framework-template
+**Oil and gas industry (Confidential) · Miquido**
 
-</details>
+I completed a project for a Polish client. I built automated tests that included QR code scanning and integrated the test suite with Sauce Labs.
 
-<details>
-  <summary>2022</summary>
+Tools included Kotlin, REST Assured, JWT, Appium, Allure, GitLab CI, Cucumber and Jira. [Framework template (private)](https://github.com/przemastro/kotlin-restassured-jwt-framework-template)
 
-###
-> I wrote an article on Tableau API usage and Tableau test automation:
-- Article: https://espeo.eu/blog/one-step-tableau-report-test-automation/
+### 2022 · Banking and Cucumber examples
 
-> I wrote an article on my little test center:
-- Article: https://espeo.eu/blog/test-center/
+**Banking (Confidential) · Miquido**
 
-> Another project another testing framework. This was first fully cloud (AWS) based project and testing solution for London Stock Exchange.
-- Technology Stack: Kotlin, Tableau, AWS S3, Snowflake, Jira, Serenity Reports, Cucumber
-- Framework Template: https://github.com/przemastro/java-aws-snowflake-tableau-framework-template
+I created reusable templates for mobile, API and performance tests using Kotlin, REST Assured, Locust, Appium, Allure, GitLab CI, Cucumber and Jira.
 
-> Added some spreadsheets teamplates created for work and private ones:
-- Technology Stack: Google SpreadSheets
-- Documentation Repository: https://github.com/przemastro/spreadsheets
+[Locust template](https://github.com/przemastro/kotlin-locust-framework-template) · [WireMock template](https://github.com/przemastro/kotlin-wiremock-framework-template)
 
-</details>
+I shared [Java examples of Cucumber features](https://github.com/przemastro/java-cucumber-framework-template), including scenario outlines, data tables and hooks.
 
-<details>
-  <summary>2021</summary>
+### 2021 · Cloud testing and Tableau
 
-###
-> Dashboard of my 2020 achivements was created:
-- Technology Stack: Python, HTML
-- App: https://github.com/przemastro/dashboard
+**London Stock Exchange**
 
-> My first mobile project. I have created my first Test Centre. This was done for Sanoma - Finnish company via Espeo Software.
-- Technology Stack: Kotlin, Open STF, RestAssured, MongoDB, Appium, Jira, Allure, Cucumber
-- Framework Template: https://github.com/przemastro/test-center
+I built my first fully cloud-based test framework for a project running on AWS. I worked with Kotlin, Tableau, Amazon S3, Snowflake, Jira, Serenity Reports and Cucumber.
 
-> Added repository with documentation templates:
-- Documentation Repository: https://github.com/przemastro/documentation-templates
+[Framework template](https://github.com/przemastro/java-aws-snowflake-tableau-framework-template)
 
-</details>
+I wrote about [automating Tableau report tests through the API](https://espeo.eu/content/one-step-tableau-report-test-automation/). I also shared [Google Sheets templates](https://github.com/przemastro/spreadsheets) for work and personal use.
 
-<details>
-  <summary>2020</summary>
+### 2020 · My first mobile project
 
-###
-> I wrote an article on test automation
-- Article: https://technology.pl-inetum.group/pl/od-zera-do-automatyzera/
+**Sanoma · Espeo Software**
 
-> I created template of a framework for test automation for several applications in Santander bank:
-- Technology Stack: Java, Maven, RestAssuerd, Jenkins, Jira
-- Framework Template: https://github.com/przemastro/java-soap-rest-framework-template
+For my first mobile project, I built a test center for Sanoma, a Finnish company. [Screenshots of the test center](https://github.com/przemastro/test-center) show its dashboards and device setup. I used Kotlin, OpenSTF, REST Assured, MongoDB, Appium, Jira, Allure and Cucumber.
 
-> I wrote an article on Tableau reports performance
-- Article: https://technology.pl-inetum.group/pl/analiza-wydajnosci-raportow-tableau-zbudowanych-na-sql-server-i-mongodb/
+I built a [dashboard](https://github.com/przemastro/dashboard) in Python and HTML to track my achievements in 2020 and shared a collection of [documentation templates](https://github.com/przemastro/documentation-templates).
 
-> I created and conducted workshop on performance testing:
-- Training Repository: https://github.com/przemastro/performance-testing-training-polish
+### 2019 · Santander and performance testing
 
-</details>
+I created a [test automation framework template](https://github.com/przemastro/java-soap-rest-framework-template) for several Santander applications using Java, Maven, REST Assured, Jenkins and Jira.
 
-<details>
-  <summary>2019</summary>
+I designed and ran a [performance testing workshop](https://github.com/przemastro/performance-testing-training-polish).
 
-###
-> My second project for Rolls Royce was pure Azure Data Warehouse one. We were measuring how much time engine parts can last. So far the most scientific project in my IT Career.
-- Technology Stack: Python, Azure Data Warehouse, QT4
-- App Template: https://github.com/przemastro/python-sqlserver-data-generator
+### 2018 · Aircraft engine data and tester training
 
-> I created Technical Tester training:
-- Glossary Repository: https://github.com/przemastro/testing-glossary-polish
-- Training Repository: https://github.com/przemastro/testing-training-polish
+**Rolls-Royce**
 
-</details>
+On my second Rolls-Royce project, we used Azure Data Warehouse to estimate the service life of aircraft engine components. It was the closest my work in IT had come to scientific research. I worked with Python and Qt 4.
 
-<details>
-  <summary>2018</summary>
+[Data generator template](https://github.com/przemastro/python-sqlserver-data-generator)
 
-###
-> My first project for Rolls Royce via Impaq. I worked as a QA, Product Owner and Team Lead having chance to coordinade several developers and testers. It was nice experience but I prefer more creative work. It was .Net Azure project for Aircraft Engines diagnostic. I had also chance to repalce for few weeks BI developer and working with Tableau:
-- Technology Stack: C#, Nunit, SQL Server, Nuget, Azure
+I developed a [technical testing course](https://github.com/przemastro/testing-training-polish) and a [testing glossary](https://github.com/przemastro/testing-glossary).
 
-> In my spare time I learned a bit of Android Programming and created my first android app:
-- Technology Stack: Java, Maven
-- App: https://github.com/przemastro/super-memo-polaco
+### 2017 · Aircraft diagnostics and Android
 
-</details>
+**Rolls-Royce · Impaq**
 
-<details>
-  <summary>2017</summary>
+I worked as a QA engineer, product owner and team lead on a .NET application for aircraft engine diagnostics. I coordinated developers and testers and spent several weeks covering for a BI developer, working with Tableau. The project used C#, NUnit, SQL Server, NuGet and Azure.
 
-### 
-> Private Project Arqonia 1.0 is completed: 
-It is a fully operational proof of concept of astronomical fandom. I learned python as well as AngularJS. I understood how web application is built so I built my own.
-- Technology Stack: Python, Flask, Angularjs, Bootstrap, HTML
-- App: https://github.com/przemastro/arqonia-1.0.
- 
-> Last two projects for Barclays and GFT: Eagle and Creds. For the second one I used framework written in C# which also used Specflow. I had also chance to create TeamCity jobs and work with Perforce
-- Technology Stack: C#, Specflow, TeamCity, Perforce, Jira
-- Framework Template: https://github.com/przemastro/csharp-selenium-framework-template
+I enjoyed leading the team and found that I especially valued hands-on creative work. In my spare time, I learned Android development and built [my first Android app](https://github.com/przemastro/super-memo-polaco) using Java and Maven.
 
-> I managed group of testers in internal GFT project. We developed application for recruitment called GoForTesting :)
-- Technology Stack: Python, Flask, Trello, Git
+### 2016 · Arqonia, Barclays and GoForTesting
 
-</details>
+**Arqonia 1.0 · Personal project**
 
-<details>
-  <summary>2016</summary>
+I learned Python and AngularJS by building [a working prototype of an online community for astronomy enthusiasts](https://github.com/przemastro/arqonia-1.0). I used Flask, Bootstrap and HTML to put the web application together.
 
-###
-> My GitHub is created
+**Barclays · GFT**
 
-> Another project for Barclays called Barclaycard - Juno Exp. This time pure Database project. In fact it was SQL Server DataWarehouse:
-- Technology Stack: Jira, SQL Server, Git
-- Framework Template: https://github.com/przemastro/tsql-framework-template
+Eagle and Creds were my last two Barclays projects at GFT. On Creds, I used a [C# test framework](https://github.com/przemastro/csharp-selenium-framework-template) with SpecFlow, configured TeamCity jobs and worked with Perforce and Jira.
 
-</details>
+**GoForTesting · GFT**
 
-<details>
-  <summary>2015</summary>
+I led a team of testers on an internal recruitment application. We used Python, Flask, Trello and Git.
 
-###
-> I turned 30
+### 2015 · Data warehouse testing
 
-> Compliance project for Barclays Investment Bank. Another framework which used dynamic reports and REST Assured: This was my first project during which I led few testers.
-- Technology stack: Java, Maven, Selenium, Testng, Dynamic Reports, Perforce, RestAssured, Jira
-- Framework Template: https://github.com/przemastro/java-restassured-framework-template
+I worked on Juno Exp for Barclaycard, a Barclays project focused on a SQL Server data warehouse. I used Jira and Git.
 
-> Rule CV was my first project for Rule Financial aka GFT. I was testing UI and backend side (SOAP UI). But I also had opportunity to perform some security scans using OWASP ZAP and configure Jenkins:
-- Technology Stack: Java, Maven, Selenium, Testng, Jira, Testlink, OWASP ZAP, Jenkins, Git
-- Framework Template: https://github.com/przemastro/java-selenium-testlink-framework-template
+[T-SQL framework template](https://github.com/przemastro/tsql-framework-template)
 
-</details>
+I also created my GitHub account.
 
-<details>
-  <summary>2014</summary>
+### 2014 · Leading a test team
 
-###
-> MIA was my first SCRUM project during which I learned PL/SQL. I was testing data migration:
-- Technology Stack: PL/SQL, HTML, Jira
-- Framework Template: https://github.com/przemastro/plsql-framework-template
+**Barclays Investment Bank**
 
-</details>
+On a compliance project, I led a team of testers for the first time. Our [test framework](https://github.com/przemastro/java-restassured-framework-template) used Java, Maven, Selenium, TestNG, DynamicReports and REST Assured. We worked with Perforce and Jira.
 
-<details>
-  <summary>2013</summary>
+**Rule Financial / GFT**
 
-###
-> I started working for Roche as contractor via Sii Poland. GLIDE and TMS were my first big projects.
-- Technology stack: HP QC, Jira, Oracle SQL
+Rule CV was my first project at Rule Financial. I tested the user interface and back-end services using Selenium and SoapUI, ran security checks with OWASP ZAP and configured Jenkins. I also used Java, Maven, TestNG, Jira, TestLink and Git.
 
-> Worked for XTM International. I created my first framework for test automation in Java and Selenium 1.0
+[Selenium and TestLink template](https://github.com/przemastro/java-selenium-testlink-framework-template)
 
-> I studied Computer Sciences at the Technical University of Poznan
+I turned 30.
 
-</details>
+### 2013 · Data migration
 
-<details>
-  <summary>2012</summary>
+On MIA, my first Scrum project, I learned PL/SQL while testing a data migration. I also used HTML and Jira.
 
-###
-> Did a lot of Freelance work via Utest. Mostly manual exploratory testing. I was testing applications for companies like Autodesk, Facebook, C&A and many more.
+[PL/SQL template](https://github.com/przemastro/plsql-framework-template)
 
-> Internship at Wikia. During that time I had first contact with OOP Java language as well as Selenium 1.0. Also learned basics of Software Testing
+### 2012 · Enterprise software and test automation
 
-</details>
+I joined Roche as a contractor through Sii Poland. GLIDE and TMS were my first large-scale projects. I worked with HP Quality Center, Jira and Oracle SQL.
 
-<details>
-  <summary>2011</summary>
+At XTM International, I built my first test automation framework using Java and Selenium 1.0.
 
-###
-> For my Master Thesis "Frequency analysis and mode identification of Beta Cephei Type star SY Equ" I created code in Matlab which searched stellar pulsations in spectroscopic data (The code sadly is lost):
-- Technology Stack: Matlab, LaTex
-- My Thesis: [https://github.com/przemastro/master-thesis-polish ](https://github.com/przemastro/master-thesis-polish/blob/master/master-thesis.pdf)
-  
-> I studied Astronomy and Astrophysics at the Katholieke Universiteit Leuven.  
+I also studied computer science at Poznań University of Technology.
 
-> Summer Internhip at the Białków Observatory (Astrophysics and Heliophysics)
+### 2011 · Getting started in software testing
 
-> I turned 20 
+During my internship at Wikia, I learned the fundamentals of software testing and got my first experience with object-oriented programming in Java and Selenium 1.0.
 
-> I studied History (1 year) at the University of Poznan. I learned a bit of latin
+As a freelance tester on uTest, I focused on manual exploratory testing for companies including Autodesk, Facebook and C&A.
 
-> I started studies in the field of Astronomy at the University of Poznan. During that time I learned C and Fortran programming languages, mostly working in Linux environment. "The C Programming Language" written by Kernighan and Rithchie shaped me for the rest of my life.
-</details>  
+### 2003–2010 · Astronomy and programming
 
-<details>
-  <summary>2003</summary>
+For my [master’s thesis on the Beta Cephei star SY Equ](https://github.com/przemastro/master-thesis-polish/blob/master/master-thesis.pdf), I wrote MATLAB code to identify stellar pulsations in spectroscopic data. I typeset the thesis in LaTeX. The original source code has since been lost.
 
-###
-> Dot-com bubble happened
+I studied astronomy and astrophysics at KU Leuven and completed a summer internship in astrophysics and heliophysics at Białków Observatory.
 
-> I learnt Turbo Pascal
+I began my astronomy studies at the University of Poznań, where I learned C and Fortran, mostly on Linux. *The C Programming Language* by Brian Kernighan and Dennis Ritchie shaped how I think about programming. I also spent a year studying history and learned some Latin.
 
-> I got my first PC with Pentium II 350 MHz processor and Windows 98
+I turned 20 in 2004.
 
-> First Java version is released
+### 1985–2002 · My first computers
 
-> Windows 95 is released
+My first encounters with computers were on a Commodore 64 and a Macintosh Plus. I turned 10 in 1994. My first PC had a 350 MHz Pentium II processor and ran Windows 98. I learned to program in Turbo Pascal.
 
-> My first contact with Macintosh Plus
+This was also the era of C++, Windows 95, the first release of Java and the dot-com boom and bust.
 
-> I turned 10
+### 1984 · The beginning
 
-> My first contact with Commodore 64
-
-> C++ is introduced
-
-</details>
-
-<details>
-  <summary>1985</summary>
-  
-###
-> I was born on the 13th of October 1984
-
-</details>
+I was born on October 13, 1984.
